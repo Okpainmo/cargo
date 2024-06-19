@@ -15,6 +15,8 @@ import urllib.request
 from urllib.error import HTTPError
 
 
+import utils.transport
+import utils.session
 TO_PUBLISH = [
     'credential/cargo-credential',
     'credential/cargo-credential-libsecret',
